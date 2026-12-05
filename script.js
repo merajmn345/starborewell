@@ -3,8 +3,8 @@
    BUSINESS CONFIGURATION
 ===================================== */
 
-const BUSINESS_NAME = "SSK Borewell";
-const PHONE = "917903080692";
+const BUSINESS_NAME = "SSK Rig Service Borewell";
+const PHONE = "917992377187";
 
 const OFFICE_LOCATION =
   "Rahat Colony Near Haj House Kadru Ranchi Jharkhand 834002";
